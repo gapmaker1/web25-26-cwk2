@@ -1,0 +1,18 @@
+COMP/XJCO3011 Coursework 2 Submission
+
+Student name:
+Student ID:
+
+Video demonstration link:
+[Paste accessible video URL here]
+
+GitHub repository URL:
+[Paste public GitHub repository URL here]
+
+Compiled index file:
+data/index.json attached separately on Minerva, or available at:
+[Paste download link here if needed]
+
+GenAI declaration:
+GenAI tools were used as a development assistant for requirement analysis, code drafting, testing ideas, and documentation drafting. All generated suggestions were reviewed and adapted to match the coursework brief.
+
