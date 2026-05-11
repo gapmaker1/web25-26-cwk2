@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+data/index.json.tmp
+XJCO3011_Coursework2_Brief__2025_2026.pdf
