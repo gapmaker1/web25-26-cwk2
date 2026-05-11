@@ -4,10 +4,10 @@ Student name:
 Student ID:
 
 Video demonstration link:
-[Paste accessible video URL here]
+https://leeds365-my.sharepoint.com/:v:/g/personal/sc22ry_leeds_ac_uk/IQBxjVIscA1fT4XnfgX8D1UWAb3SmZNTom3CZcFepL00w_M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=F2cxVh
 
 GitHub repository URL:
-[Paste public GitHub repository URL here]
+https://github.com/gapmaker1/web25-26-cwk2
 
 Compiled index file:
 data/index.json attached separately on Minerva, or available at:
@@ -15,4 +15,3 @@ data/index.json attached separately on Minerva, or available at:
 
 GenAI declaration:
 GenAI tools were used as a development assistant for requirement analysis, code drafting, testing ideas, and documentation drafting. All generated suggestions were reviewed and adapted to match the coursework brief.
-

@@ -6,5 +6,6 @@ htmlcov/
 .venv/
 venv/
 env/
+*.mp4
 data/index.json.tmp
 XJCO3011_Coursework2_Brief__2025_2026.pdf
