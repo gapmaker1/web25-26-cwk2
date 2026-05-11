@@ -200,10 +200,12 @@ def main() -> int:
     if len(sys.argv) > 1:
         return run_single_command(sys.argv[1:])
 
-    SearchToolShell().cmdloop()
+    try:
+        SearchToolShell().cmdloop()
+    except KeyboardInterrupt:
+        print("\nInterrupted. Exiting search tool.")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

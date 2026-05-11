@@ -105,3 +105,14 @@ def test_run_single_command_rejects_unknown_command(capsys) -> None:
     assert exit_code == 1
     assert "Usage: python -m src.main" in output
 
+
+def test_main_handles_keyboard_interrupt(monkeypatch, capsys) -> None:
+    class InterruptingShell:
+        def cmdloop(self) -> None:
+            raise KeyboardInterrupt
+
+    monkeypatch.setattr(main.sys, "argv", ["prog"])
+    monkeypatch.setattr(main, "SearchToolShell", InterruptingShell)
+
+    assert main.main() == 0
+    assert "Interrupted. Exiting search tool." in capsys.readouterr().out
